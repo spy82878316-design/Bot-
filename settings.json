@@ -1,0 +1,12 @@
+{
+  "channel_1": "-1004364716437",
+  "channel_2": "-1004433068331",
+  "channel_3": "-1004377505674",
+  "active_channel": "1",
+  "header": "🔥 New Video Alert! 🔥",
+  "footer": "🚨 SPECIAL VIDEOS HERE ⤵️\n👇👇👇👇👇👇👇👇👇👇👇\nhttps://t.me/+RuwEjpHLE0hiNGE9\n👍 Like | ❤️ React | 🔗Join",
+  "post_number_enabled": true,
+  "part_number_enabled": true,
+  "template": "{post}\n\n{header}\n\n👇 𝗙𝗨𝗟𝗟 𝗩𝗜𝗗𝗘𝗢 𝗟𝗜𝗡𝗞 👇\n\n{link}\n\n{footer}",
+  "total_posts": 26
+}
